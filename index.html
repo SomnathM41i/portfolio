@@ -37,7 +37,7 @@
     .story-intro .section-title .accent { color: var(--story-accent); }
     .story-layout { display: grid; grid-template-columns: minmax(260px, .8fr) minmax(380px, 1.2fr); gap: clamp(32px, 7vw, 100px); align-items: start; }
     .story-chapters { grid-column: 1; grid-row: 1; }
-    .story-step { min-height: 76vh; display: flex; flex-direction: column; justify-content: center; padding: 56px 0; opacity: .42; transition: opacity .45s ease; }
+    .story-step { min-height: 56vh; display: flex; flex-direction: column; justify-content: center; padding: 56px 0; opacity: .42; transition: opacity .45s ease; }
     .story-step.is-active { opacity: 1; }
     .story-mobile-frame { display: none; }
     .story-step-count { color: var(--story-accent); font: 12px var(--font-mono); letter-spacing: 2px; text-transform: uppercase; }
@@ -331,39 +331,39 @@
             <span class="story-step-count">01 / 05 · Introduction</span>
             <h3>Hi, I'm Somnath.</h3>
             <p>Software engineer by profession, builder by passion. I turn ideas into useful products, one commit at a time.</p>
-            <img class="story-mobile-frame" src="images/slide1.png" alt="Somnath introduces himself as a software engineer and builder" loading="lazy" width="1254" height="1254">
+            <img class="story-mobile-frame" src="images/slide1.jpg" alt="Somnath introduces himself as a software engineer and builder" loading="lazy" width="1254" height="1254">
           </article>
           <article class="story-step" data-story-step="1">
             <span class="story-step-count">02 / 05 · What I build</span>
             <h3>Ideas into products.</h3>
             <p>Web applications, AI agents, SaaS products, and automation systems designed to solve real problems.</p>
-            <img class="story-mobile-frame" src="images/slide2.png" alt="Somnath's work across web development, AI, SaaS, and automation" loading="lazy" width="1254" height="1254">
+            <img class="story-mobile-frame" src="images/slide2.jpg" alt="Somnath's work across web development, AI, SaaS, and automation" loading="lazy" width="1254" height="1254">
           </article>
           <article class="story-step" data-story-step="2">
             <span class="story-step-count">03 / 05 · My philosophy</span>
             <h3>Code. Build. Learn. Repeat.</h3>
             <p>Consistent progress, curiosity, and sharing what I learn keep the work moving forward.</p>
-            <img class="story-mobile-frame" src="images/slide3.png" alt="Somnath's philosophy of solving problems, learning, sharing, and growing" loading="lazy" width="1254" height="1254">
+            <img class="story-mobile-frame" src="images/slide3.jpg" alt="Somnath's philosophy of solving problems, learning, sharing, and growing" loading="lazy" width="1254" height="1254">
           </article>
           <article class="story-step" data-story-step="3">
             <span class="story-step-count">04 / 05 · Outside work</span>
             <h3>Room for life, too.</h3>
             <p>Coffee, nature, travel, music, and learning help me reset and bring fresh ideas back to the work.</p>
-            <img class="story-mobile-frame" src="images/slide4.png" alt="Somnath's interests beyond work: coffee, travel, nature, fitness, learning, and music" loading="lazy" width="1254" height="1254">
+            <img class="story-mobile-frame" src="images/slide4.jpg" alt="Somnath's interests beyond work: coffee, travel, nature, fitness, learning, and music" loading="lazy" width="1254" height="1254">
           </article>
           <article class="story-step" data-story-step="4">
             <span class="story-step-count">05 / 05 · Your turn</span>
             <h3>Building something?</h3>
             <p>Have an idea, a project, or just want to connect? I’m open to good conversations and collaborations.</p>
-            <img class="story-mobile-frame" src="images/slide5.png" alt="Somnath invites visitors to discuss projects and collaboration" loading="lazy" width="1254" height="1254">
+            <img class="story-mobile-frame" src="images/slide5.jpg" alt="Somnath invites visitors to discuss projects and collaboration" loading="lazy" width="1254" height="1254">
           </article>
         </div>
         <div class="story-stage" aria-label="Somnath's five-part visual story">
-          <img class="story-frame is-active" src="images/slide1.png" alt="Somnath introduces himself as a software engineer and builder" fetchpriority="high" width="1254" height="1254">
-          <img class="story-frame" src="images/slide2.png" alt="Somnath's work across web development, AI, SaaS, and automation" loading="lazy" width="1254" height="1254">
-          <img class="story-frame" src="images/slide3.png" alt="Somnath's philosophy of solving problems, learning, sharing, and growing" loading="lazy" width="1254" height="1254">
-          <img class="story-frame" src="images/slide4.png" alt="Somnath's interests beyond work: coffee, travel, nature, fitness, learning, and music" loading="lazy" width="1254" height="1254">
-          <img class="story-frame" src="images/slide5.png" alt="Somnath invites visitors to discuss projects and collaboration" loading="lazy" width="1254" height="1254">
+          <img class="story-frame is-active" src="images/slide1.jpg" alt="Somnath introduces himself as a software engineer and builder" fetchpriority="high" width="1254" height="1254">
+          <img class="story-frame" src="images/slide2.jpg" alt="Somnath's work across web development, AI, SaaS, and automation" loading="lazy" width="1254" height="1254">
+          <img class="story-frame" src="images/slide3.jpg" alt="Somnath's philosophy of solving problems, learning, sharing, and growing" loading="lazy" width="1254" height="1254">
+          <img class="story-frame" src="images/slide4.jpg" alt="Somnath's interests beyond work: coffee, travel, nature, fitness, learning, and music" loading="lazy" width="1254" height="1254">
+          <img class="story-frame" src="images/slide5.jpg" alt="Somnath invites visitors to discuss projects and collaboration" loading="lazy" width="1254" height="1254">
           <div class="story-progress" aria-live="polite"><span id="storyProgressLabel">01 / 05</span><span class="story-progress-track" aria-hidden="true"><span class="story-progress-fill" id="storyProgressFill"></span></span><span>Keep scrolling</span></div>
         </div>
       </div>
@@ -918,19 +918,47 @@
       if (!steps.length || steps.length !== frames.length) return;
 
       document.body.classList.add('story-enhanced');
-      const observer = new IntersectionObserver((entries) => {
-        const current = entries.filter(entry => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (!current) return;
-        const index = steps.indexOf(current.target);
-        if (index < 0) return;
+      // Pick the step whose centre is closest to the viewport centre. Checking
+      // every step on each frame (rather than only the observer entries that
+      // changed) keeps fast scrolls from skipping or lagging a slide.
+      let activeIndex = -1;
+      const setActive = (index) => {
+        if (index === activeIndex) return;
+        activeIndex = index;
         steps.forEach((step, stepIndex) => step.classList.toggle('is-active', stepIndex === index));
         frames.forEach((frame, frameIndex) => frame.classList.toggle('is-active', frameIndex === index));
         label.textContent = `${String(index + 1).padStart(2, '0')} / ${String(steps.length).padStart(2, '0')}`;
         fill.style.width = `${((index + 1) / steps.length) * 100}%`;
-      }, { threshold: [0.2, 0.45, 0.7], rootMargin: '-20% 0px -20% 0px' });
+      };
+      const update = () => {
+        const middle = window.innerHeight / 2;
+        let best = 0;
+        let bestDistance = Infinity;
+        steps.forEach((step, index) => {
+          const rect = step.getBoundingClientRect();
+          const distance = Math.abs(rect.top + rect.height / 2 - middle);
+          if (distance < bestDistance) { bestDistance = distance; best = index; }
+        });
+        setActive(best);
+      };
 
-      steps.forEach(step => observer.observe(step));
+      // Only listen to scroll while the story is near the screen.
+      let queued = false;
+      const onScroll = () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => { queued = false; update(); });
+      };
+      new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) {
+          window.addEventListener('scroll', onScroll, { passive: true });
+          window.addEventListener('resize', onScroll, { passive: true });
+          update();
+        } else {
+          window.removeEventListener('scroll', onScroll);
+          window.removeEventListener('resize', onScroll);
+        }
+      }, { rootMargin: '25% 0px' }).observe(story);
     })();
   </script>
 </body>

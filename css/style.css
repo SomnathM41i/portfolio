@@ -245,7 +245,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:26px 32px
 /* ============ UX / ENGAGEMENT (added) ============ */
 
 /* Perf: skip off-screen paint for below-fold sections */
-section[id]:not(#home){content-visibility:auto;contain-intrinsic-size:900px}
 
 /* Scroll progress */
 .scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--green-dim),var(--green));z-index:1000;box-shadow:0 0 12px var(--green-glow)}

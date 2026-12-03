@@ -51,7 +51,7 @@
   };
 
   const initScrollSpy = () => {
-    const sectionIds = ['about', 'skills', 'experience', 'projects', 'certifications', 'contact'];
+    const sectionIds = ['about', 'story', 'skills', 'experience', 'projects', 'certifications', 'contact'];
     const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
     if (!sections.length) return;
 
