@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /resume-src.html
+Disallow: /scripts/
+
+Sitemap: https://somnathm41i-portfolio.vercel.app/sitemap.xml
